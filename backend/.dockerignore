@@ -1,0 +1,10 @@
+.git
+.gitignore
+
+.vscode
+
+README.md
+
+docker-compose.yml
+
+.DS_Store
